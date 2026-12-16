@@ -17,4 +17,3 @@ Lab Watch is a private tool for doctors at one hospital. It reads the doctor's o
 - To delete the backups, open drive.google.com → Settings → Manage apps → Lab Watch → "Delete hidden app data", or remove Lab Watch's access at myaccount.google.com/permissions.
 - Uninstalling Lab Watch removes all data from the phone.
 
-Contact: kedarnaikwork@gmail.com
